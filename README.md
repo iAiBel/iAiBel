@@ -15,7 +15,7 @@
 
 ### 🧬 Sobre mim
 
-Biomédica que trocou o jaleco pelo Jupyter Notebook, mas manteve o rigor do laboratório. Hoje uso o mesmo cuidado analítico que tinha com amostras biológicas para transformar dados brutos em decisões, só que agora os "resultados de exame" viram modelos preditivos.
+Biomédica que trocou o jaleco pelo Python, mas manteve o rigor do laboratório. Hoje uso o mesmo cuidado analítico que tinha com amostras biológicas para transformar dados brutos em decisões, só que agora os "resultados de exame" viram modelos preditivos.
 
 - 🔭 Trabalho com Machine Learning, NLP com LLMs e Visão Computacional, com foco em saúde e cidades inteligentes
 - 🧠 Atualmente na Residência em IA do Instituto de Pesquisas Eldorado (com a UnB), atuando em Backend e Engenharia de Dados no **EconoMIA**
